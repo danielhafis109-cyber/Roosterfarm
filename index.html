@@ -1,52 +1,271 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>roosterfarm — Produk</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Roosterfarm — Bibit Ayam Unggul</title>
+
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#172033;background:#fff}
-header{padding:18px 6%;border-bottom:1px solid #eee;font-size:24px;font-weight:800}header span{color:#e85d04}
-.hero{padding:55px 8%;background:linear-gradient(135deg,#fff2e8,#f7f8ff)}
-.eyebrow{font-size:12px;font-weight:800;letter-spacing:2px;color:#e85d04}
-h1{font-size:clamp(40px,8vw,64px);margin:10px 0}h1 span{color:#e85d04}
-.hero p{font-size:18px;line-height:1.6;color:#657084;max-width:650px}
-.products{padding:55px 8%}.card{max-width:700px;border:1px solid #eee;border-radius:20px;overflow:hidden;box-shadow:0 12px 35px #00000012;background:#fff}
-.media{display:grid;grid-template-columns:1fr 1fr;gap:0;background:#f4f4f4}.media img,.media video{width:100%;height:360px;object-fit:cover;display:block}
-.info{padding:24px}.price{font-size:22px;font-weight:800;margin:10px 0 18px}
-.btn{display:inline-block;background:#e85d04;color:#fff;padding:14px 20px;border-radius:10px;text-decoration:none;font-weight:bold}
-.note{color:#657084;line-height:1.6}
-footer{margin-top:40px;padding:35px 8%;background:#172033;color:#fff}
-@media(max-width:650px){.media{grid-template-columns:1fr}.media img,.media video{height:300px}}
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:#17213a;
+  background:#fff8f3;
+}
+
+header{
+  padding:20px 7%;
+  background:white;
+  border-bottom:1px solid #eee;
+  font-size:30px;
+  font-weight:800;
+}
+
+header span{
+  color:#ed5b00;
+}
+
+.hero{
+  padding:65px 8%;
+  background:linear-gradient(135deg,#fff0e7,#fffaf7);
+}
+
+.eyebrow{
+  font-size:14px;
+  font-weight:800;
+  letter-spacing:3px;
+  color:#ed5b00;
+}
+
+h1{
+  font-size:clamp(42px,8vw,70px);
+  margin:12px 0;
+  line-height:1.05;
+}
+
+h1 span{
+  color:#ed5b00;
+}
+
+.hero p{
+  font-size:20px;
+  line-height:1.6;
+  color:#657084;
+  max-width:650px;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:18px 30px;
+  background:#ed5b00;
+  color:white;
+  text-decoration:none;
+  border-radius:18px;
+  font-size:18px;
+  font-weight:700;
+}
+
+.products{
+  padding:55px 8%;
+  background:white;
+}
+
+.products h2{
+  font-size:34px;
+  margin-top:5px;
+}
+
+.card{
+  max-width:850px;
+  margin:auto;
+  background:#fff;
+  border-radius:25px;
+  overflow:hidden;
+  box-shadow:0 10px 35px rgba(0,0,0,.10);
+  border:1px solid #eee;
+}
+
+.media{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0;
+}
+
+.media img,
+.media video{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  display:block;
+  background:#f5f5f5;
+}
+
+.info{
+  padding:28px;
+}
+
+.info h2{
+  margin-top:0;
+  font-size:28px;
+}
+
+.price{
+  font-size:25px;
+  font-weight:800;
+  color:#ed5b00;
+  margin:15px 0;
+}
+
+.note{
+  color:#657084;
+  line-height:1.6;
+}
+
+.order{
+  display:inline-block;
+  margin-top:15px;
+  padding:14px 22px;
+  background:#ed5b00;
+  color:white;
+  text-decoration:none;
+  border-radius:12px;
+  font-weight:700;
+}
+
+footer{
+  margin-top:40px;
+  padding:35px 8%;
+  background:#17213a;
+  color:white;
+  text-align:center;
+}
+
+@media(max-width:650px){
+
+  header{
+    padding:18px 6%;
+    font-size:28px;
+  }
+
+  .hero{
+    padding:55px 8%;
+  }
+
+  .hero p{
+    font-size:18px;
+  }
+
+  .products{
+    padding:45px 6%;
+  }
+
+  .media{
+    grid-template-columns:1fr;
+  }
+
+  .media img,
+  .media video{
+    height:260px;
+  }
+
+  .card{
+    border-radius:20px;
+  }
+}
 </style>
 </head>
+
 <body>
-<header>rooster<span>farm</span></header>
+
+<header>
+  rooster<span>farm</span>
+</header>
+
 <section class="hero">
-<p class="eyebrow">TOKO BIBIT AYAM</p>
-<h1>rooster<span>farm</span></h1>
-<p>Menjual bibit unggul ayam impor.</p>
+
+  <p class="eyebrow">TOKO BIBIT AYAM</p>
+
+  <h1>
+    Bibit ayam <span>unggul.</span><br>
+    Harga bersahabat.
+  </h1>
+
+  <p>
+    Temukan bibit ayam pilihan dengan proses pemesanan
+    sederhana langsung lewat WhatsApp.
+  </p>
+
+  <a class="btn"
+     href="https://wa.me/628xxxxxxxxxx"
+     target="_blank">
+     Pesan Sekarang
+  </a>
+
 </section>
 
 <section class="products">
-<p class="eyebrow">PRODUK</p>
-<h2>Bibit Ayam Impor</h2>
-<div class="card">
-<div class="media">
-<img src="media/ayam-produk.jpeg" alt="Ayam produk roosterfarm">
-<video controls playsinline preload="metadata">
-<source src="media/ayam-produk.mov" type="video/quicktime">
-Browser Anda tidak mendukung video.
-</video>
-</div>
-<div class="info">
-<h2>Bibit Unggul Ayam Impor</h2>
-<p class="note">Foto dan video produk tersedia dalam satu kartu produk. Hubungi roosterfarm untuk informasi stok, jenis ayam, dan pemesanan.</p>
-<a class="btn" href="https://wa.me/6285230659991?text=Halo%20roosterfarm%2C%20saya%20tertarik%20dengan%20bibit%20ayam%20impor." target="_blank">Pesan via WhatsApp</a>
-</div>
-</div>
+
+  <p class="eyebrow">PRODUK</p>
+
+  <h2>Bibit Ayam Pilihan</h2>
+
+  <div class="card">
+
+    <div class="media">
+
+      <!-- FILE ADA DI FOLDER UTAMA GITHUB -->
+      <img
+        src="ayam-produk.jpeg"
+        alt="Bibit ayam Roosterfarm"
+      >
+
+      <!-- FILE VIDEO ADA DI FOLDER UTAMA GITHUB -->
+      <video controls playsinline preload="metadata">
+        <source
+          src="ayam-produk.mov"
+          type="video/quicktime"
+        >
+        Browser Anda tidak mendukung video.
+      </video>
+
+    </div>
+
+    <div class="info">
+
+      <h2>Bibit Ayam Impor</h2>
+
+      <div class="price">
+        Hubungi untuk harga
+      </div>
+
+      <p class="note">
+        Bibit ayam pilihan dengan kualitas unggul.
+        Cocok untuk peternak yang menginginkan
+        ayam sehat dan berkualitas.
+      </p>
+
+      <a
+        class="order"
+        href="https://wa.me/628xxxxxxxxxx"
+        target="_blank">
+        Pesan via WhatsApp
+      </a>
+
+    </div>
+
+  </div>
+
 </section>
 
-<footer><strong>roosterfarm</strong><p>WhatsApp: +62 852-3065-9991</p></footer>
+<footer>
+  © 2026 Roosterfarm — Bibit Ayam Unggul
+</footer>
+
 </body>
 </html>
